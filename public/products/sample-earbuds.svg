@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="20" fill="#F8FAFC"/>
+  <rect x="115" y="130" width="170" height="150" rx="38" fill="#0F172A"/>
+  <rect x="135" y="160" width="52" height="80" rx="20" fill="#334155"/>
+  <rect x="213" y="160" width="52" height="80" rx="20" fill="#334155"/>
+  <circle cx="200" cy="255" r="6" fill="#22C55E"/>
+  <text x="200" y="345" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="16" font-weight="600">ANC Wireless Earbuds</text>
+</svg>

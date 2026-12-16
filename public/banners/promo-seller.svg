@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" fill="none">
+  <rect width="1200" height="180" rx="18" fill="#FFF7ED"/>
+  <rect x="2" y="2" width="1196" height="176" rx="16" stroke="#FDBA74" stroke-width="2"/>
+  <text x="48" y="78" fill="#9A3412" font-family="Arial, sans-serif" font-size="30" font-weight="800">Sell on Priora Mega Mart — LKR 1,500 / month</text>
+  <text x="48" y="122" fill="#C2410C" font-family="Arial, sans-serif" font-size="20" font-weight="500">Reach customers across all 25 Sri Lankan districts with your own seller dashboard.</text>
+  <rect x="930" y="60" width="220" height="56" rx="12" fill="#EA580C"/>
+  <text x="1040" y="95" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="19" font-weight="700">Register as Seller</text>
+</svg>

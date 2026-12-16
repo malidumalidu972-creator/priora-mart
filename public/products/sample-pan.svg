@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="20" fill="#F8FAFC"/>
+  <ellipse cx="185" cy="200" rx="105" ry="65" fill="#334155"/>
+  <ellipse cx="185" cy="195" rx="90" ry="52" fill="#475569"/>
+  <rect x="280" y="188" width="90" height="22" rx="10" fill="#0F172A"/>
+  <text x="200" y="345" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="16" font-weight="600">Non-Stick Granite Pan</text>
+</svg>

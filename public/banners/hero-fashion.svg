@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#g2)"/>
+  <circle cx="980" cy="210" r="170" fill="#F97316" fill-opacity="0.18"/>
+  <text x="72" y="135" fill="#FB923C" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">NEW SEASON COLLECTION</text>
+  <text x="72" y="210" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="52" font-weight="800">Fashion &amp; Footwear</text>
+  <text x="72" y="265" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="25" font-weight="500">100% Cotton Tees, Sneakers &amp; Everyday Essentials</text>
+  <rect x="72" y="305" width="210" height="52" rx="12" fill="#F97316"/>
+  <text x="177" y="338" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Explore Fashion</text>
+</svg>

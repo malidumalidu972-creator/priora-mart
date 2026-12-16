@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="20" fill="#F8FAFC"/>
+  <path d="M85 245 Q120 175 185 170 L245 200 Q300 210 315 245 L310 265 L85 265 Z" fill="#EA580C"/>
+  <rect x="80" y="260" width="235" height="24" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <text x="200" y="345" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="16" font-weight="600">Lightweight Running Sneakers</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#g1)"/>
+  <circle cx="1020" cy="110" r="180" fill="#FFFFFF" fill-opacity="0.08"/>
+  <circle cx="1100" cy="340" r="140" fill="#FDBA74" fill-opacity="0.16"/>
+  <text x="72" y="135" fill="#FFEDD5" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">PRIORA MEGA MART • SRI LANKA</text>
+  <text x="72" y="210" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="54" font-weight="800">Islandwide Flash Deals</text>
+  <text x="72" y="265" fill="#FFEDD5" font-family="Arial, sans-serif" font-size="26" font-weight="500">Up to 50% Off • Cash on Delivery &amp; Bank Transfer</text>
+  <rect x="72" y="305" width="210" height="52" rx="12" fill="#FFFFFF"/>
+  <text x="177" y="338" text-anchor="middle" fill="#EA580C" font-family="Arial, sans-serif" font-size="20" font-weight="700">Shop Flash Deals</text>
+</svg>
